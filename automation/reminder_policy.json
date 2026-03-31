@@ -1,0 +1,16 @@
+{
+  "timezone": "Asia/Saigon",
+  "cadence": ["07:00", "12:00", "16:00"],
+  "deepWork": {
+    "start": "09:00",
+    "end": "10:00"
+  },
+  "urgentThresholdHours": 48,
+  "quietHours": {
+    "start": "23:00",
+    "end": "07:00"
+  },
+  "dedupeHours": 3,
+  "maxTopItems": 3,
+  "tone": "gentle"
+}
